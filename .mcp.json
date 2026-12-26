@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "lightning": {
+      "type": "http",
+      "url": "https://mcp.lightning-tactical.com/"
+    }
+  }
+}
