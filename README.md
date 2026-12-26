@@ -1,4 +1,4 @@
-# Lightning Tactical
+# Lightning tactical systems
 
 Find the sessions you organized or played with Lightning modules and review their operations: final scores, area captures, team line-ups, trophies and operator performance. Look up operator profiles and learn how the operation modes work.
 

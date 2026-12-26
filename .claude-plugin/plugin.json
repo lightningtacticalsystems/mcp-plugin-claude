@@ -1,7 +1,8 @@
 {
   "name": "lightning-tactical",
-  "displayName": "Lightning Tactical",
-  "version": "0.3.0",
+  "displayName": "Lightning tactical systems",
+  "icon": "./.claude-plugin/icon.png",
+  "version": "0.3.1",
   "description": "Find your Lightning sessions and review their operations: scores, area captures, teams, operator performance and profiles.",
   "author": {
     "name": "Morgan Wild",
@@ -17,5 +18,8 @@
     "operators",
     "sessions"
   ],
-  "privacyPolicyUrl": "https://lightning-tactical.com/articles/legal/privacy-policy"
+  "documentationUrl": "https://lightning-tactical.com/articles/ai/mcp/summary",
+  "supportUrl": "https://lightning-tactical.com/articles/ai/mcp/summary",
+  "privacyPolicyUrl": "https://lightning-tactical.com/articles/legal/privacy-policy",
+  "termsOfServiceUrl": "https://lightning-tactical.com/articles/legal/terms-of-use"
 }
