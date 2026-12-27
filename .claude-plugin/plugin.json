@@ -2,8 +2,8 @@
   "name": "lightning-tactical",
   "displayName": "Lightning tactical systems",
   "icon": "./.claude-plugin/icon.png",
-  "version": "0.3.1",
-  "description": "Find your Lightning sessions and review their operations: scores, area captures, teams, operator performance and profiles.",
+  "version": "0.3.2",
+  "description": "Find your Lightning sessions and review their operations: scores, operator actions, teams and operator profiles.",
   "author": {
     "name": "Morgan Wild",
     "url": "https://lightning-tactical.com"
